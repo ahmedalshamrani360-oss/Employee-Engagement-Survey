@@ -27,9 +27,9 @@
   .section-top{padding:17px 14px 14px}.section-top h1{font-size:23px;line-height:1.35}.section-top p{font-size:15px}
   .questions{padding-inline:14px}.question{padding-block:20px;scroll-margin-top:calc(var(--mobile-header-height) + 80px);scroll-margin-bottom:calc(var(--mobile-actions-height) + 16px)}
   .question-title{font-size:17px;line-height:1.6;gap:8px;margin-bottom:13px}.qnum{font-size:13px;min-width:23px}
-  .options{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
-  .option{grid-column:span 2}.option:nth-child(n+4){grid-column:span 3}
-  .option span{font-size:14px;min-height:68px;padding:7px 4px;line-height:1.3;overflow-wrap:normal;word-break:normal;border:2px solid #d3dfe4;gap:4px}
+  .options{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+  .option{grid-column:span 2}.option:nth-child(4){grid-column:2 / span 2}.option:nth-child(5){grid-column:4 / span 2}
+  .option span{font-size:14px;height:100%;min-height:76px;padding:7px 4px;line-height:1.3;overflow-wrap:normal;word-break:normal;border:2px solid #d3dfe4;gap:4px}
   .option span b{font-size:18px}.option input:checked+span{padding:7px 4px;border-color:var(--teal-dark)}
   .feedback{padding:19px 14px}.feedback label{font-size:17px}.feedback textarea{font-size:16px;min-height:140px}
   .bottom{position:fixed;z-index:35;bottom:0;inset-inline:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -5px 20px #142c4610;border-top:1px solid var(--line)}
